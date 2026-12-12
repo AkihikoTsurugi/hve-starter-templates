@@ -23,3 +23,10 @@ __pycache__/
 
 # Logs
 *.log
+# Infrastructure as code (AWS CDK / Terraform)
+cdk.out/
+.terraform/
+*.tfstate
+*.tfstate.*
+*.tfvars
+!*.tfvars.example
